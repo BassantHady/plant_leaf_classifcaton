@@ -1,8 +1,8 @@
-# Mulberry Leaf Disease Classification using Deep Learning
+# Plant Leaf Classification using Deep Learning
 
 ## Overview
 
-This project implements a **Deep Learning-based image classification system** for identifying **10 different mulberry leaf classes** from leaf images. The goal is to compare the performance of a **custom Convolutional Neural Network (CNN)** with a **Transfer Learning approach (VGG16)** and demonstrate the effectiveness of pretrained models on relatively small datasets.
+This project implements a **Deep Learning-based image classification system** for identifying **10 different plant leaf classes** from leaf images. The goal is to compare the performance of a **custom Convolutional Neural Network (CNN)** with a **Transfer Learning approach (VGG16)** and demonstrate the effectiveness of pretrained models on relatively small datasets.
 
 The dataset contains **3,719 leaf images**, and the best-performing model achieved approximately **88% validation accuracy** using **VGG16 Transfer Learning**.
 
